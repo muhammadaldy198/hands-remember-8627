@@ -6,9 +6,10 @@
 
 A neglected houseplant writes one polite, cutting note to the person who forgot to water it. The program in this repository writes that single line to `/output/entry.txt`.
 
-The note thanks the owner for handling it gently in March.
-It answers with root hairs still reaching for those hands.
-That reach for hands now spent elsewhere is the whole sting, and it closes the single line.
+The note thanks the owner for steadying its stem with thumbs.
+It answers by still straightening for those hands.
+That straightening for hands spent on elevator buttons is the whole sting, and it closes the single line.
+A button press never steadied a stem the way thumbs did.
 
 ## Run it
 

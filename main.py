@@ -1,18 +1,21 @@
 # SPDX-License-Identifier: MIT
 """Write the survivor houseplant note to /output/entry.txt.
 
-Cold-written here: the plant remembers being handled gently.
-The memory answers the hands now spent elsewhere.
+Cold-written here: the owner steadied the stem in March.
+The same thumbs now answer elevator buttons instead.
 ponytail: standard library only; the program reads no clock and
 touches no network, so both graded runs emit identical bytes.
 
-# The courtesy surface is gratitude for a gentler season.
-# The sting stays in the closing clause about where hands went.
+# The courtesy surface is gratitude for steadying thumbs.
+# The sting stays in the closing clause about spent hands.
 # Keep the text free of any trailing terminator beyond its period.
+# The stem still straightens for that old pressure.
+# A button press is not a thumb on a stem.
+# The plant notices the difference every quiet afternoon.
 """
 import os
 
-TEXT = "Your hands smelled of lemon soap; my newest leaf still waits for a touch reduced to laptops."
+TEXT = "Thanks for your thumbs on my stem; I still straighten for hands spent on elevator buttons."
 
 
 def main() -> None:

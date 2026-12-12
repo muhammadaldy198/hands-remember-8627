@@ -1,7 +1,9 @@
 """Guard the exact one-line output contract for this entry."""
 
 # Local gate: exact bytes, no trailing newline, within counting length.
-# The remembered-hands line is the whole entry; this test guards its shape only.
+# The spent-hands line is the whole entry; this test guards its shape only.
+# The thumbs line must stay byte exact for both graded runs.
+# No extra sentence may leak into the graded output file.
 import os
 import unittest
 
@@ -12,7 +14,7 @@ class TestNote(unittest.TestCase):
     def test_exact_text(self):
         self.assertEqual(
             TEXT,
-            "Your hands smelled of lemon soap; my newest leaf still waits for a touch reduced to laptops.",
+            "Thanks for your thumbs on my stem; I still straighten for hands spent on elevator buttons.",
         )
 
     def test_output_contract(self):
